@@ -14,21 +14,31 @@ This could include:
 - Common issues and troubleshooting tips
 
 ## How to use this project
-1. Make sure Python 3 is installed on your system.
-2. Download the 'bikeshare_starter.py' code and the CSV files.
-3. open the project folder for Use and run the bikeshare_starter.py file to explore data.
-4. The data file 'new_york_city.csv' contains the dataset.
-5. All code is documented and organized in functions.
+1. Ensure Python 3 is installed on your system.
+2. Place 'bikeshare_starter.py' and the CSV data files in the same directory.
+3. Open a terminal inside the project folder.
+4. Run the project using:
+   python 3 bikeshare_starter.py.
+4. Follow the on-screen instructions to choose city, month, and day.
 
 ## Notes
-- Data files are not included in GitHub to reduce repository size.
 - This README explains how to navigate and run the project.
 - Make sure the CSV data file is in the same directory as the python file.
 - Check that all required python libraries are installed. 
 
+## Project File
+This project contains:
+- bikeshare_starter.py → Main python script
+- new_york_city.csv → Sample dataset
+- README.md → Project documentation
+
+## Data Created
+Date Created: November 2025
+Last Updated: November 2025
 
 
-## Contribution guidelines
+
+## Contribution Guidelines
 
 If you welcome contributions, provide guidelines on how others can contribute to your project.
 
